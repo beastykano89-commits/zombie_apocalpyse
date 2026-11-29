@@ -1,1 +1,1 @@
-
+A collection of Python game development projects built to explore programming concepts and for interactive user experiences. This repository includes various games, including an interactive Zombie Apocalypse game, as well as collaborative game projects.
