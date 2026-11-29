@@ -1,4 +1,4 @@
-# Kano, Mokwena
+
 '''
 Rules: there can only be Agent P or Major F else BOOM!
 '''
